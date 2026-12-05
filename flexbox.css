@@ -1,0 +1,7 @@
+/* Flexbox layout rules */
+.hero-actions, .visual-topline, .visual-bottomline, .footer-inner {
+  display: flex;
+  align-items: center;
+}
+.hero-actions { flex-wrap: wrap; }
+.visual-topline, .visual-bottomline, .footer-inner { justify-content: space-between; }
